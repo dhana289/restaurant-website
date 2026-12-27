@@ -1,0 +1,720 @@
+
+/* =====================================
+   GOOGLE FONT
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    color: #323f4b;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+    background-color: #ffffff;
+}
+
+.food-munch-logo {
+    width: 80px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: #323f4b;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #d0b200;
+}
+
+
+/* =====================================
+   BANNER SECTION
+===================================== */
+
+.banner-section-bg-container {
+    background-image: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.banner-heading {
+    color: #ffffff;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.banner-caption {
+    color: #ffffff;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.custom-button {
+    color: #ffffff;
+    background-color: #d0b200;
+    width: 130px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    margin: 15px 5px;
+    cursor: pointer;
+}
+
+.custom-button:hover {
+    background-color: #b99b00;
+}
+
+.custom-outline-button {
+    color: #ffffff;
+    background-color: #d0b200;
+    width: 130px;
+    height: 45px;
+    border: 1px solid #d0b200;
+    border-radius: 8px;
+    margin: 15px 5px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   SECTION COMMON STYLES
+===================================== */
+
+.wcu-section,
+.explore-menu-section,
+.healthy-food-section,
+.delivery-and-payment-section,
+.follow-us-section {
+    padding: 45px 20px;
+}
+
+.wcu-section {
+    background-color: #f9fbfe;
+}
+
+.section-heading {
+    color: #183b56;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.section-description {
+    color: #5a7184;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   WHY CHOOSE US
+===================================== */
+
+.wcu-card {
+    background-color: #ffffff;
+    border: 1px solid #e5eaf4;
+    border-radius: 16px;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 20px;
+}
+
+.wcu-card-image {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.wcu-card-title {
+    color: #323f4b;
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+.wcu-card-description {
+    color: #7b8794;
+    font-size: 16px;
+}
+
+.offers {
+    color: #323f4b;
+    font-weight: 700;
+    font-style: italic;
+}
+
+
+/* =====================================
+   EXPLORE MENU
+===================================== */
+
+.explore-menu-section {
+    background-color: #ffffff;
+}
+
+.menu-item-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 15px;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.13);
+}
+
+.menu-item-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.menu-card-title {
+    color: #323f4b;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+.menu-item-link {
+    color: #d0b200;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.menu-item-link:hover {
+    color: #b99b00;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   FOOD DETAILS POPUP
+===================================== */
+
+.food-details-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.food-details-box {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 1000px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 15px;
+    padding: 25px;
+    position: relative;
+}
+
+.food-details-box h2 {
+    color: #183b56;
+    font-size: 27px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 35px 25px;
+}
+
+.close-popup {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: transparent;
+    color: #323f4b;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.close-popup:hover {
+    color: #d0b200;
+}
+
+
+/* =====================================
+   FOOD ITEMS GRID
+===================================== */
+
+.food-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.food-card {
+    min-width: 0;
+    background-color: #ffffff;
+    border: 1px solid #e5eaf4;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.food-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.food-card h3 {
+    color: #183b56;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 5px 0 8px;
+}
+
+.food-card p {
+    color: #7b8794;
+    font-size: 14px;
+    min-height: 40px;
+    margin-bottom: 10px;
+}
+
+.food-price {
+    color: #d0b200;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.add-to-cart-btn {
+    width: 100%;
+    padding: 10px 15px;
+    color: #ffffff;
+    background-color: #d0b200;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #b99b00;
+}
+
+
+/* =====================================
+   CART BUTTON
+===================================== */
+
+.cart-nav-btn {
+    background-color: #d0b200;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 5px 10px;
+    white-space: nowrap;
+}
+
+.cart-nav-btn:hover {
+    background-color: #b99b00;
+}
+
+.cart-count {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 21px;
+    height: 21px;
+    padding: 2px 5px;
+    margin-left: 4px;
+    background-color: #ffffff;
+    color: #183b56;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   CART POPUP
+===================================== */
+
+.cart-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.cart-box {
+    position: relative;
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    max-height: 85vh;
+    overflow-y: auto;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.cart-box h2 {
+    color: #183b56;
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 30px 25px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5eaf4;
+}
+
+.cart-item h3 {
+    color: #183b56;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.cart-item p {
+    color: #7b8794;
+    font-size: 14px;
+    margin: 0;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-controls button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d0b200;
+    color: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.quantity-controls span {
+    color: #183b56;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.remove-cart-item {
+    background-color: #dc3545;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 7px 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.remove-cart-item:hover {
+    background-color: #bd2130;
+}
+
+.cart-total {
+    color: #183b56;
+    font-size: 21px;
+    font-weight: 700;
+    text-align: right;
+    margin-top: 20px;
+}
+
+.empty-cart {
+    color: #7b8794;
+    text-align: center;
+    font-size: 17px;
+    padding: 25px 0;
+}
+
+
+/* =====================================
+   HEALTHY FOOD SECTION
+===================================== */
+
+.healthy-food-section {
+    background-color: #f9fbfe;
+}
+
+.healthy-food-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+.healthy-food-section h1 {
+    color: #183b56;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.healthy-food-section p {
+    color: #5a7184;
+    font-size: 16px;
+}
+
+
+/* =====================================
+   DELIVERY AND PAYMENT
+===================================== */
+
+.delivery-and-payment-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+.delivery-and-payment-section h1 {
+    color: #183b56;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.delivery-and-payment-section p {
+    color: #5a7184;
+    font-size: 16px;
+}
+
+.payment-card-img {
+    width: 50px;
+    height: 35px;
+    object-fit: contain;
+    margin: 5px;
+}
+
+
+/* =====================================
+   FOLLOW US
+===================================== */
+
+.follow-us-section {
+    background-color: #f9fbfe;
+    text-align: center;
+}
+
+.follow-us-icon-container {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #faf7e8;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+.follow-us-icon-container .icon {
+    color: #d0b200;
+    font-size: 35px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer-section {
+    background-color: #0d2436;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer-section-mail-id {
+    color: #959ead;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.footer-section-address {
+    color: #959ead;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .banner-heading {
+        font-size: 36px;
+    }
+
+    .banner-caption {
+        font-size: 20px;
+    }
+
+    .food-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .food-details-box {
+        padding: 20px;
+    }
+
+    .food-card img {
+        height: 140px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media screen and (max-width: 576px) {
+
+    .food-munch-logo {
+        width: 65px;
+        height: 60px;
+    }
+
+    .banner-section-bg-container {
+        min-height: 75vh;
+    }
+
+    .banner-heading {
+        font-size: 29px;
+    }
+
+    .banner-caption {
+        font-size: 17px;
+    }
+
+    .section-heading {
+        font-size: 24px;
+    }
+
+    .food-details-overlay,
+    .cart-overlay {
+        padding: 10px;
+    }
+
+    .food-details-box {
+        max-height: 92vh;
+        padding: 18px 12px;
+    }
+
+    .food-details-box h2 {
+        font-size: 22px;
+    }
+
+    .food-list {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .food-card img {
+        height: 190px;
+    }
+
+    .cart-box {
+        max-height: 90vh;
+        padding: 20px 15px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-total {
+        font-size: 19px;
+    }
+
+    .cart-nav-btn {
+        margin: 5px 0;
+    }
+
+    .follow-us-icon-container {
+        width: 65px;
+        height: 65px;
+    }
+
+    .follow-us-icon-container .icon {
+        font-size: 28px;
+    }
+
+}
+
+.thanking-customers-section-img{
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
